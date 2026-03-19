@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juancho's Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Juancho's Store</h1>
+    </header>
+
+    <main class="contenedor-principal">
+        <section id="contenedor-productos" class="grilla-productos">
+            <p>Cargando productos...</p>
+        </section>
+
+        <aside class="seccion-carrito">
+            <h2>Tu Carrito</h2>
+            <ul id="lista-carrito">
+            </ul>
+            <div class="total-carrito">
+                <p>Total: $<span id="precio-total">0.00</span></p>
+                <button id="btn-comprar">Finalizar Compra</button>
+            </div>
+        </aside>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
